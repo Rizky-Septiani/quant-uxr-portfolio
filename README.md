@@ -7,7 +7,7 @@
 ## 👋 About Me
 I am a Licensed Clinical Psychologist who has successfully transitioned into Quantitative UX Research & Behavioral Data Science. My professional background spans academic, technical, and clinical domains—giving me a unique edge in understanding complex human behaviors, unconscious user processes, and emotional friction points. By marrying psychological rigor with advanced statistical computing in Python and SQL, I translate messy behavioral data into airtight, bulletproof business insights and feature prioritization models that executive leaders can confidently act upon.
 
-**Core Competencies:** Python (Pandas, Statsmodels, SciPy, Seaborn) | Advanced Statistical Modeling (OLS Regression, ANOVA, Hypothesis Testing) | Psychometric Scaling (Likert, SUS) | Data Communication & Product Strategy.
+**Core Competencies:** Python (`pandas`, `numpy`, `statsmodels`, `scipy.stats`, `scikit-learn`, `matplotlib`, `seaborn`) | Experimental Design & Governance (A/B Testing, Power & MDE Sizing, SRM Auditing, Guardrail Monitoring, Sequential Testing, $2 \times 2$ Factorial MVT) | Statistical & Bayesian Inference (Frequentist Z/Chi-Square, OLS Regression, ANOVA, Beta-Binomial Bayesian Modeling, Multiple-Testing Control, Bootstrap & Monte Carlo) | Psychometrics & UX Measurement (Likert Scaling, SUS, HEART, EFA, Cohort Heterogeneity) | SQL & BI Analytics (CTEs, Window Functions, Funnel & Cohort Analysis, Google Looker Studio) | Data Communication & Product Strategy.
 
 ---
 
@@ -52,20 +52,28 @@ Executive Impact & Data Pipeline: Uncovered a 55% drop-off rate between app open
 
 ---
 
-### 04 · [Stage 4 — Coming Soon]
+### 04. End-to-End A/B Testing & Behavioral Experimentation Pipeline
+**Ecosystem:** GajiKu Fintech (`EXP-2024-047`) | **Tools:** `Python` `Frequentist & Bayesian Inference` `SRM & Guardrail Auditing` `Factorial MVT`
+
+* **Methodological Rigor:** Evaluated a Blue-to-Green CTA redesign across $N = 16,000$ randomized users ($31.575\%$ vs. $33.350\%$; $+1.775\%$ absolute / $+5.62\%$ relative lift, $z = 2.40$, $p = 0.0083$, $95\%$ CI $[+0.32\%, +3.23\%]$, Cohen's $h = 0.038$), paired with **Bayesian Beta-Binomial modeling** ($P(\text{Treatment} > \text{Control}) = 99.2\%$), **Sample Ratio Mismatch (SRM)** checks, multiple-testing corrections, and $2 \times 2$ factorial MVT.
+* **Guardrail & Cohort Diagnostics:** Verified zero system degradation across session duration ($+6.2\text{s}$, $p < 0.0001$) and error rate ($3.11\%$ vs. $3.26\%$, $p = 0.2946$), with consistent positive lift across Android ($+3.3\%$), iOS ($+2.0\%$), returning users ($+2.0\%$), and new users ($+4.0\%$).
+* **Executive Impact:** Recommended **100% production rollout** (~295 incremental transfers/day, ~IDR 46B/month transaction volume, ~IDR 1B/month monetized uplift) alongside automated error-rate rollback triggers and follow-up CTA micro-interaction MVT.
+
+➔ [View Full Stage 4 Diagnostics & Notebook](./04_ab_testing/)
 
 ---
 
 ## 🛠️ Data Science & UX Research Tech Stack
 
 | Category | Tools & Libraries |
-|----------|-------------------|
+| :--- | :--- |
 | **Programming Languages** | Python, SQL (SQLite, ANSI SQL, PostgreSQL / BigQuery) |
-| **Statistical Computations** | `statsmodels`, `scipy.stats`, `numpy`, `scikit-learn` |
-| **Data Manipulation** | `pandas` |
-| **Data Visualization & BI** | `matplotlib`, `seaborn` (Custom Executive Dashboards), Google Looker Studio |
-| **Advanced SQL Analytics** | Window Functions (`LAG()`, Moving Averages, Running Totals), Multi-Layer CTEs, Funnel & Cohort Analytics |
-| **UX & Psychometric Metrics** | Likert Scaling, System Usability Scale (SUS), HEART Framework, Exploratory Factor Analysis (EFA) |
+| **Data Manipulation & Resampling** | `pandas`, `numpy`, Bootstrap Resampling, Monte Carlo Simulation |
+| **Statistical Computations & Inference** | `statsmodels`, `scipy.stats`, `scikit-learn`, Frequentist Z/Chi-Square Tests, Beta-Binomial Bayesian Inference, Cohen's $h$ |
+| **Experimentation & Governance** | Power & MDE Sizing, Sample Ratio Mismatch (SRM) Auditing, Guardrail Monitoring, Sequential Testing (Lan–DeMets Alpha Spending), Multiple-Testing Corrections (FWER/FDR, Bonferroni, Benjamini–Hochberg), $2 \times 2$ Factorial MVT |
+| **Data Visualization & BI** | `matplotlib`, `seaborn` (Executive Dashboards & Diagnostic Decks), Google Looker Studio |
+| **Advanced SQL Analytics** | Window Functions (`LAG()`, Moving Averages, Running Totals), Multi-Layer CTEs, Funnel & Cohort Segmentation |
+| **UX & Psychometric Metrics** | Likert Scaling, System Usability Scale (SUS), HEART Framework, Exploratory Factor Analysis (EFA), Subgroup Heterogeneity Testing |
 | **Environments** | Google Colab, Jupyter Notebooks, GitHub |
 
 ---
@@ -78,8 +86,8 @@ Executive Impact & Data Pipeline: Uncovered a 55% drop-off rate between app open
 2. Environment Setup & Dependencies:
 Ensure Python 3.10+ is installed along with the required libraries:
 pip install numpy pandas matplotlib seaborn scipy factor_analyzer
-3. Execute the Notebook:
-Open and run all cells in stage 1 & 2 using Jupyter Notebook or Google Colab.
+3. **Execute the Notebooks & SQL Scripts:** Open and run all cells in Stages 1–4 using Jupyter Notebook or Google Colab. For Stage 3 SQL deliverables (if stored as standalone `.sql` files alongside notebook queries), inspect or execute them in a SQL client (e.g., DB Browser for SQLite, DBeaver, or BigQuery/PostgreSQL console) or via Python `sqlite3` / `pandas` inside the notebook.
+
 
 *This portfolio serves as a live testament to continuous learning and empirical rigor. Updated regularly.*  
 *Open for global opportunities, technical collaborations, and research discussions.*
