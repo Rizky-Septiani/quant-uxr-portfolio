@@ -23,7 +23,25 @@ An end-to-end A/B testing experimentation report evaluating a CTA button color r
   * **Pre-Test Planning:** Power/MDE sizing, runtime feasibility, and pre-registered ship/iterate/stop criteria.
   * **Post-Test Audit:** SRM check, guardrail stability, cohort breakdowns, and business volume translation.
   * **Advanced Statistics:** Multiple-testing control (Bonferroni / Benjamini-Hochberg), formal interaction tests, bootstrap & non-parametric checks for skewed metrics, and $2 \times 2$ factorial MVT.
-* **`ab_test_slide_deck_final.png`** — Executive summary dashboard.
+* **Visual Artifacts (`*.png`)** — 13 diagnostic charts and executive summary figures listed below.
+
+## 🖼️ Repository & Visual Artifacts
+
+| Artifact (`*.png`) | Focus / What It Shows |
+| :--- | :--- |
+| `ab_test_descriptive.png` | Descriptive metrics for CTA button color optimization over a 14-day runtime (conversion rate, session duration, error rate) |
+| `ab_scenario_comparison.png` | Side-by-side comparison across 5 rollout/experimentation scenarios |
+| `bayesian_ab_test.png` | Bayesian Beta-Binomial analysis framework and posterior modeling |
+| `power_heatmap.png` | Power analysis sensitivity and feasibility trade-offs (MDE vs. sample size) |
+| `power_visualization.png` | Power analysis visualizing Type I and Type II errors ($H_0$ vs. $H_1$ sampling distributions) and empirical statistical power curve (1,000 Monte Carlo runs) |
+| `peeking_problem.png` | Continuous monitoring and Type I error inflation |
+| `sequential_testing.png` | Sequential testing with Lan–DeMets alpha spending functions (cumulative and incremental) |
+| `novelty_effect.png` | Novelty effect detection and empirical diagnostics |
+| `segmented_analysis.png` | Segmented subgroup analysis comparing Android vs. iOS platform performance |
+| `multiple_testing_problem.png` | Family-Wise Error Rate (FWER) inflation—why unadjusted multiple testing risks false discoveries |
+| `multiple_testing_correction.png` | Multiple-testing correction comparison (Bonferroni vs. Benjamini-Hochberg) |
+| `mvt_analysis.png` | Multivariate testing ($2 \times 2$ full factorial analysis) |
+| `ab_test_slide_deck_final.png` | Final executive stakeholder summary slide deck |
 
 ## 🚀 How to Run
 
